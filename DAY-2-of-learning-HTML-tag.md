@@ -1,0 +1,3 @@
+I have been thinking about my yesterday action. But there were lots of mistake i have made. I have forgot to put < in front of the tag. so it got wrong. day i am going to learn about br tag. the effect is to make the word under the other word. For example, my 
+                                                                                                        friend
+the other one is H tag. it's meaning is heading. so it make the title of the text. you can use <h1>, <h2>, <h3>...<h6>. h1 is the high title. and other h2, h3.. are lower title. 
